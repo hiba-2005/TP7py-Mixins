@@ -43,7 +43,7 @@ Modéliser une classe `Document` en utilisant des mixins pour :
 
 
 ### Résultat visuel
-<div align="center"> <img src="image/Exercice1.jpg" alt="Résultat Exercice 1" width="1000"/> <p><em>Figure 1</em></p> </div>
+<div align="center"> <img src="Exercice1.jpg" alt="Résultat Exercice 1" width="1000"/> <p><em>Figure 1</em></p> </div>
 
 ##  Exercice 2 : Contrat, sérialisation, historique et journalisation
 
@@ -78,7 +78,7 @@ Modéliser une classe `Contrat` combinant plusieurs mixins :
 
 
 ### Résultat visuel
-<div align="center"> <img src="image/Exercice2.jpg" alt="Résultat Exercice 2" width="1000"/> <p><em>Figure 2</em></p> </div>
+<div align="center"> <img src="Exercice2.jpg" alt="Résultat Exercice 2" width="1000"/> <p><em>Figure 2</em></p> </div>
 ---
 
 ##  Exercice 3 : Tâche, validation, historique des descriptions, journalisation
@@ -135,7 +135,7 @@ Mettre en place un système de gestion de tâches professionnelles avec :
     - affiche les anciennes versions de la description.
 
 ### Résultat visuel
-<div align="center"> <img src="image/Exercice3.jpg" alt="Résultat Exercice 3" width="1000"/> <p><em>Figure 3</em></p> </div>
+<div align="center"> <img src="Exercice3.jpg" alt="Résultat Exercice 3" width="1000"/> <p><em>Figure 3</em></p> </div>
 
 ---
 
